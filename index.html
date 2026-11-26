@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Conversion Mix Lab · Imran Ali</title>
+<style>
+*{box-sizing:border-box}body{background:#fbf8ef;color:#222e2a;font:17px/1.55 system-ui;margin:auto;max-width:940px;padding:32px clamp(16px,5vw,64px)}a{color:#075a51}header,footer{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}h1{font:clamp(42px,8vw,78px)/1.02 Georgia,serif;letter-spacing:-.05em;margin:50px 0 12px}h2{font:32px/1.2 Georgia,serif;margin:12px 0}main>p{max-width:65ch}.panel{background:white;border:1px solid #c8d3c9;border-radius:16px;padding:clamp(16px,4vw,32px);margin:24px 0}.chart{margin:16px 0}.chart div{display:grid;grid-template-columns:64px 1fr 56px;align-items:center;gap:12px}.chart i{display:block;background:#00766b;height:14px;border-radius:3px}.chart div+div i{background:#9e4a22}input{width:100%;accent-color:#00766b}label{font-weight:650}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}th,td{text-align:right;border-bottom:1px solid #d5ded4;padding:8px 3px}th:first-child,td:first-child{text-align:left}footer{border-top:1px solid #b4bdb3;padding:20px 0}output{color:#075a51}small{display:block}button{padding:6px 10px;cursor:pointer}
+</style>
+<header><span>Imran Ali / Business analytics</span><a href="https://github.com/imranali-ds/conversion-mix-lab">Source &amp; setup ↗</a></header>
+<main><h1>Conversion Mix Lab</h1><p>Search has the higher overall conversion rate. Would you move budget there? Compare both channels with the same mix of new and returning visitors.</p>
+<section class="panel"><h2>Observed conversion</h2><p>Each channel had 1,000 sessions. Returning visitors accounted for 80% of Search traffic and 20% of Social traffic.</p><div class="chart" id="observed"></div></section>
+<section class="panel"><h2>Match the audiences</h2><p>Keep each channel’s within-group rates fixed. Choose the share of returning visitors both channels should receive.</p>
+<label for="mix">Returning visitors · <output id="share" for="mix">50%</output></label><input type="range" min="0" max="100" value="50" id="mix"><button id="reset">Use pooled mix (50%)</button>
+<div class="chart" id="adjusted"></div><p id="finding" aria-live="polite"></p></section>
+<h2>Audit the counts</h2><p>Synthetic session counts for a teaching example. Each session has at most one order. The four groups are mutually exclusive.</p>
+<table><thead><tr><th>Channel</th><th>Audience</th><th>Sessions</th><th>Orders</th><th>Rate</th></tr></thead><tbody id="rows"></tbody></table>
+<h2>Budget decision</h2><p>Hold the proposed shift to Search. Social converts better within both audience groups. Test the channels on comparable audiences and measure acquisition cost and profit before reallocating spend. These constructed rates illustrate a ranking reversal and cannot establish a causal channel effect.</p></main>
+<footer><a href="data.json">Download source counts</a><span>Synthetic data · November 2026</span></footer>
+<script type="module" src="app.js"></script></html>

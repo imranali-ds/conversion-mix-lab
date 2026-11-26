@@ -1,0 +1,6 @@
+[
+  {"channel":"Search","audience":"New","sessions":200,"orders":8},
+  {"channel":"Search","audience":"Returning","sessions":800,"orders":192},
+  {"channel":"Social","audience":"New","sessions":800,"orders":48},
+  {"channel":"Social","audience":"Returning","sessions":200,"orders":56}
+]
